@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #a4dcfb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.calculadora {
+    background-color: #540458;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.pantalla {
+    background-color: #cda5a5; /* Fondo claro para simular la pantalla LCD */
+    color: #1cb62c;
+    font-size: 3em;
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    overflow: hidden; /* Para manejar números largos */
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas de igual ancho */
+    gap: 10px;
+}
+
+.botones button {
+    background-color: #f561c4;
+    color: #fff;
+    border: none;
+    padding: 20px;
+    font-size: 1.5em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.botones button:hover {
+    background-color: #2cbef4;
+}
+
+.operador {
+    background-color: #ff9500; /* Botones de operación en color naranja */
+}
+
+.operador:hover {
+    background-color: #ffa520;
+}
+
+.igual {
+    background-color: #007aff; /* Botón de igual en color distinto */
+}
+
+.igual:hover {
+    background-color: #2196f3;
+}
+
+.span-dos {
+    grid-column: span 2; /* Para que el botón '0' ocupe dos columnas */
+}
